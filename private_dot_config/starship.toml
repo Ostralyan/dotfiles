@@ -20,7 +20,7 @@ $kotlin\
 $haskell\
 $python\
 [](fg:green bg:sapphire)\
-$gcloud\
+$status\
 [](fg:sapphire bg:lavender)\
 $time\
 [ ](fg:lavender)\
@@ -137,6 +137,12 @@ format = '[[ $symbol( $context) ](fg:crust bg:sapphire)]($style)'
 symbol = "󱇶"
 style = "fg:crust bg:sapphire"
 format = '[[ $symbol $project ](fg:crust bg:sapphire)]($style)'
+
+[status]
+disabled = false
+symbol = "✘"
+style = "fg:crust bg:sapphire"
+format = '[[ $symbol $status ](fg:crust bg:sapphire)]($style)'
 
 [time]
 disabled = false

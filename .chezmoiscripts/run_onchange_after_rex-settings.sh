@@ -20,12 +20,10 @@ set_ client.setting.terminal.cursor.shaders value=true
 set_ client.setting.terminal.cursor.shader value=warp
 set_ client.setting.interface.appearance.style value=glass
 set_ client.setting.interface.appearance.scheme value=dark
-set_ client.setting.interface.appearance.tint value=true
+set_ client.setting.interface.appearance.tint value=false
 
-# Pink (mauve) outline that slides to the focused pane; dim the others.
-set_ client.setting.interface.active_panes.active_border value=true
-set_ client.setting.interface.active_panes.active_border_color value=magenta
-set_ client.setting.interface.active_panes.active_border_animation value=move
+# No active-pane outline (distracting); just dim unfocused panes.
+set_ client.setting.interface.active_panes.active_border value=false
 set_ client.setting.interface.inactive_panes.content_opacity value=75
 
 # Compact chrome: tabs sized to their titles, one icon each, headers on hover.

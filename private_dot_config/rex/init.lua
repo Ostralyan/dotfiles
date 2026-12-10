@@ -9,8 +9,20 @@ rex.bind("alt+a>c", "client.tab.new")
 rex.bind("alt+a>,", "client.tab.rename")
 rex.bind("alt+a>shift+\\", "pane.split", { direction = "right" })
 rex.bind("alt+a>-", "pane.split", { direction = "down" })
-rex.bind("alt+shift+h", "client.tab.goto", { index = -1 })
-rex.bind("alt+shift+l", "client.tab.goto", { index = 1 })
+rex.bind("alt+shift+h", "client.tab.previous")
+rex.bind("alt+shift+l", "client.tab.next")
+
+-- tmux defaults
+rex.bind("alt+a>z", "pane.zoom")
+rex.bind("alt+a>x", "pane.close")
+rex.bind("alt+a>[", "pane.copy_mode.enter")
+rex.bind("alt+a>s", "session.switch")
+rex.bind("alt+a>shift+4", "session.rename") -- prefix $
+rex.bind("alt+a>o", "pane.focus_next")
+rex.bind("alt+a>=", "pane.balance")
+for i = 1, 9 do
+  rex.bind("alt+a>" .. i, "client.tab.goto", { index = i })
+end
 
 -- Resizing (tmux bind -r): plain sequences, plus a repeat mode (alt+a then ctrl+r).
 rex.bind("alt+a>ctrl+j", "pane.resize", { amount = 15, direction = "down" })
